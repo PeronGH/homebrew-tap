@@ -2,13 +2,13 @@
   "repo": "PeronGH/trojanflared",
   "description": "Cloudflare Tunnel client with a built-in Trojan-over-WebSocket proxy",
   "license": "MIT",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "sha256": {
-    "darwin-arm64": "79474a4b3b8f5ab9ac298b0b4b41721edcbc6141ab300cbf167074607eee9d2c",
-    "darwin-amd64": "f91135c39389c8faf0f2c84f48522843a639f775aa7f1d376401c70197a309c2",
-    "linux-arm64": "24b807b8ca134fa6f6a90023f223c937979ba8371de8439ddcd9c21323165a32",
-    "linux-amd64": "bc57e2632c24843e362c0a20f91104d024528cd94b21d741b4a94becd516368b",
-    "windows-arm64": "64baf8569b3a9bf98ede19fb19043f96ca6d059189515ed052957cb1aaad4264",
-    "windows-amd64": "98dfe562615ca56da036d5cd68bbe3919ec39dc0970705e7ad6eb875433665f2"
+    "darwin-arm64": "85aa11adc69167e0b84ed9e446b8ab36c20b0ca77e9d282112a53cfb0832e6ac",
+    "darwin-amd64": "d62b7341ce5e901dd2ecf89308e083a365ac26625950fd47aee62e130bdd8400",
+    "linux-arm64": "525295b6d3579ae48eb93513cc94d71eb5833477b33ef7b453a8d7071bde709b",
+    "linux-amd64": "56f4797f831316a0959afcbdf4e311ab85af5e6fb062a5029f39e7dba277102d",
+    "windows-arm64": "f78b796c196cf99b1094710b845b3452fe25ab3d260214aa9576450695186a13",
+    "windows-amd64": "cd5fcd0ccf80f8f9633b577dc1bb961ff8edcc7f1804f2bca989b3e68c94ecb1"
   }
 }
