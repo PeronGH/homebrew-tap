@@ -1,24 +1,28 @@
 class Sub2sing < Formula
   desc "Convert proxy subscriptions to sing-box configuration"
   homepage "https://github.com/PeronGH/singer"
-  version "20"
+  version "0.25.0"
   license "GPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/PeronGH/singer/releases/download/v20/sub2sing-darwin-arm64"
-      sha256 "8567c9e1b6fdc7983f4f102a465117e6793b0d01c114554305ea9f1362ccb2e0"
+      url "https://github.com/PeronGH/singer/releases/download/v0.25.0/sub2sing-darwin-arm64"
+      sha256 "de73c76de6589ba201fdc23015fd69cbcba27ce08292ba6ce91f2debd6681de1"
+    end
+    on_intel do
+      url "https://github.com/PeronGH/singer/releases/download/v0.25.0/sub2sing-darwin-amd64"
+      sha256 "dce78a2671900269ee1832d422a1def753b094a461346e30bb818151bdff9479"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/PeronGH/singer/releases/download/v20/sub2sing-linux-arm64"
-      sha256 "712a110577d16f237e414932a2bb7503233e5b712b9870fd3c2871c2c333f775"
+      url "https://github.com/PeronGH/singer/releases/download/v0.25.0/sub2sing-linux-arm64"
+      sha256 "456c450711fbeadc1383541f41f11ca5cf601812bce20afcd8562ed6ea1a8bde"
     end
     on_intel do
-      url "https://github.com/PeronGH/singer/releases/download/v20/sub2sing-linux-amd64"
-      sha256 "0c7279242f3990d8c1890494e7baef9e5df7bfdbaba8cb8284575b2c1e5ba184"
+      url "https://github.com/PeronGH/singer/releases/download/v0.25.0/sub2sing-linux-amd64"
+      sha256 "903168d58af6388e4f6a60bd0dbad9f931c0d0e7bccdc6750f3c9911a4bad3e1"
     end
   end
 

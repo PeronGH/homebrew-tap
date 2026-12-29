@@ -2,12 +2,13 @@
   "repo": "PeronGH/singer",
   "description": "Convert proxy subscriptions to sing-box configuration",
   "license": "GPL-3.0-only",
-  "version": "20",
+  "version": "0.25.0",
   "sha256": {
-    "darwin-arm64": "8567c9e1b6fdc7983f4f102a465117e6793b0d01c114554305ea9f1362ccb2e0",
-    "linux-arm64": "712a110577d16f237e414932a2bb7503233e5b712b9870fd3c2871c2c333f775",
-    "linux-amd64": "0c7279242f3990d8c1890494e7baef9e5df7bfdbaba8cb8284575b2c1e5ba184",
-    "windows-arm64": "1a7636262e5ff4fe0085af094ee891578bf881cf8dfcf8c1f2bd1b596fade643",
-    "windows-amd64": "cc55378179b34a52e41ee949abe5d85913acfbd7b068d1eaac844a4029d7110b"
+    "darwin-arm64": "de73c76de6589ba201fdc23015fd69cbcba27ce08292ba6ce91f2debd6681de1",
+    "darwin-amd64": "dce78a2671900269ee1832d422a1def753b094a461346e30bb818151bdff9479",
+    "linux-arm64": "456c450711fbeadc1383541f41f11ca5cf601812bce20afcd8562ed6ea1a8bde",
+    "linux-amd64": "903168d58af6388e4f6a60bd0dbad9f931c0d0e7bccdc6750f3c9911a4bad3e1",
+    "windows-arm64": "c9a1ed8bdc67531d97f1a85bdda81ae3dc1c46b68939b0e1c1bd39f8d1736523",
+    "windows-amd64": "1cd0062d4887d213e8ab1f2c1b99ec4b8601359df94e1644679bb719b58a103a"
   }
 }
