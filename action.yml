@@ -1,0 +1,33 @@
+name: Update Homebrew tap and winget source
+description: Update a package from its latest GitHub release.
+
+inputs:
+  package:
+    description: Name of the package to update.
+    required: true
+  deploy-key:
+    description: SSH key with write access to PeronGH/homebrew-tap.
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/checkout@v7
+      with:
+        repository: PeronGH/homebrew-tap
+        ssh-key: ${{ inputs.deploy-key }}
+        path: homebrew-tap
+    - uses: oven-sh/setup-bun@v2
+      with:
+        bun-version-file: homebrew-tap/package.json
+    - shell: bash
+      working-directory: homebrew-tap
+      env:
+        GH_TOKEN: ${{ github.token }}
+        PACKAGE: ${{ inputs.package }}
+      run: |
+        git config user.name "github-actions[bot]"
+        git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+        bun src/update.ts "$PACKAGE"
+        git pull --rebase # Another package may have been updated meanwhile.
+        git push
