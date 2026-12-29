@@ -1,28 +1,28 @@
 class Wisp2socks < Formula
   desc "HTTP and SOCKS5 proxy over the Wisp protocol"
   homepage "https://github.com/PeronGH/wisp2socks"
-  version "0.1.1"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/PeronGH/wisp2socks/releases/download/v0.1.1/wisp2socks-darwin-arm64"
-      sha256 "64fbfb44e07f8a9630b36dd39bd2319792aa2a299325536ccd9cfcb462994ee2"
+      url "https://github.com/PeronGH/wisp2socks/releases/download/v0.1.2/wisp2socks-darwin-arm64"
+      sha256 "6ed6afa5acbf5803bda2c5fd90f89b09eaf15413b08a660b00d5470d95a51778"
     end
     on_intel do
-      url "https://github.com/PeronGH/wisp2socks/releases/download/v0.1.1/wisp2socks-darwin-amd64"
-      sha256 "ea940b220813f446a9634eece5d3b1cb6c09474cd18d40b1ba041f641e2b7730"
+      url "https://github.com/PeronGH/wisp2socks/releases/download/v0.1.2/wisp2socks-darwin-amd64"
+      sha256 "5716095af35359ea43c04d0497be6f4670d30ca002652ffb69a7bccc97a5b701"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/PeronGH/wisp2socks/releases/download/v0.1.1/wisp2socks-linux-arm64"
-      sha256 "72340d4cc6aedbb32d678b9a888823d92e16adda096c5c7ddf0b824c695a5098"
+      url "https://github.com/PeronGH/wisp2socks/releases/download/v0.1.2/wisp2socks-linux-arm64"
+      sha256 "f5f72bfdff8622855f391cfd4f9299e70e7cd63f105bc6af89581b55b15ea197"
     end
     on_intel do
-      url "https://github.com/PeronGH/wisp2socks/releases/download/v0.1.1/wisp2socks-linux-amd64"
-      sha256 "8573421ae5e5137a7a372e5ae9843fcba9717c4fcee95ad076e844e23d8a9b90"
+      url "https://github.com/PeronGH/wisp2socks/releases/download/v0.1.2/wisp2socks-linux-amd64"
+      sha256 "db7b4d1db141b5a0ccd4d1bdc5eda016322687bfe5fc6ce122816fe1d6eab71a"
     end
   end
 
