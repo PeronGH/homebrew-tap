@@ -1,28 +1,28 @@
 class Pintle < Formula
   desc "Lightweight unofficial CLI client for EagleCloud Yunshu"
   homepage "https://github.com/PeronGH/pintle"
-  version "0.11.0"
+  version "0.12.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/PeronGH/pintle/releases/download/v0.11.0/pintle-darwin-arm64"
-      sha256 "8f90da32a74359b28b5820ecbb8bd3362e42d85de6ced47cfae9583bc60919e5"
+      url "https://github.com/PeronGH/pintle/releases/download/v0.12.0/pintle-darwin-arm64"
+      sha256 "14cd3c5099165f11c507438d664e3924c748c893af1b3a079d6da62172327bd7"
     end
     on_intel do
-      url "https://github.com/PeronGH/pintle/releases/download/v0.11.0/pintle-darwin-amd64"
-      sha256 "ab34063fb4f17a7f8b31182577f489d048cf74f50a3a71d3ae15fcd19cb449c1"
+      url "https://github.com/PeronGH/pintle/releases/download/v0.12.0/pintle-darwin-amd64"
+      sha256 "4bb872413339a4cddb5697963b7fc6e50d7cacbf4e574b7d2c2834f51e525705"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/PeronGH/pintle/releases/download/v0.11.0/pintle-linux-arm64"
-      sha256 "8deee96ea7e65d99accdd97ccd5563380da337b796f1e935f7eb90b64232a4c3"
+      url "https://github.com/PeronGH/pintle/releases/download/v0.12.0/pintle-linux-arm64"
+      sha256 "dadf36b347ff1c0d185ad2960a969cc07ca3b129f80b3dd19fea7e6537f77b3e"
     end
     on_intel do
-      url "https://github.com/PeronGH/pintle/releases/download/v0.11.0/pintle-linux-amd64"
-      sha256 "7f384b201b50328f6ce6fe6dd462c65cca0ddf5df169fb25646cc53684908acf"
+      url "https://github.com/PeronGH/pintle/releases/download/v0.12.0/pintle-linux-amd64"
+      sha256 "d3c058ce0e93cb0ae02287e04b18554c7bf09b755f46699e9e44dc7b624da9c8"
     end
   end
 
