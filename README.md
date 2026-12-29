@@ -6,6 +6,13 @@ Homebrew tap and winget source for my tools.
 brew install PeronGH/tap/pintle
 ```
 
+On Windows, add the source once from an administrator terminal, then install:
+
+```powershell
+winget source add -n peron -a https://winget.ihack.uk -t Microsoft.Rest
+winget install pintle -s peron
+```
+
 Each package is described by `packages/<name>.json`. `src/worker.ts` serves them as a winget REST source, which Cloudflare deploys on every push.
 
 ## Updating packages
