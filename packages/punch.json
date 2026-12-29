@@ -1,0 +1,11 @@
+{
+  "repo": "PeronGH/punch",
+  "description": "Peer-to-peer TCP and UDP port forwarding over iroh",
+  "license": "MIT",
+  "version": "8",
+  "sha256": {
+    "darwin-arm64": "5dc1d527782ad4b0f2bc61eb38036ba703a9dd28aadf8ff837304f2cda3da56b",
+    "linux-arm64": "2013ed004a940551d9c3bd3fc6952eedf0f39c0598d03650df6d29bf65b6ee41",
+    "linux-amd64": "7f7cced19891546289f4824a88ad31bd331348ea90cfca27ddb2e6af2ca04168"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "repo": "PeronGH/trojanflared",
+  "description": "Cloudflare Tunnel client with a built-in Trojan-over-WebSocket proxy",
+  "license": "MIT",
+  "version": "0.1.6",
+  "sha256": {
+    "darwin-arm64": "23e73f52784b7c05487bef9cb4cf747401010dbc0f66916794c91765c3b29505",
+    "darwin-amd64": "af8aec691c2ffbf40534e615a4ef193bb6c8ac7b633e93fcd501f7c0afee35fb",
+    "linux-arm64": "d92b1349813fac696a0c3e602d6bc6b73bba1211ceb84b19558c9489786f81d2",
+    "linux-amd64": "2f6d61ba9a69ad4a63305b71e880921e0f73805b850475fd8ca3e234e1e05cd7",
+    "windows-arm64": "d58abd406ce61889f61813c83bedf55c7fbdea3cb25e2bea5ee24075fcea1298",
+    "windows-amd64": "456335e171fb0df57501cfa7f577b54a178d6a9e6dfb40ba2a6874ee342ccb6e"
+  }
+}

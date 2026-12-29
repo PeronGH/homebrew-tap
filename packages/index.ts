@@ -1,4 +1,9 @@
 import pintle from "./pintle.json";
+import printproxy from "./printproxy.json";
+import punch from "./punch.json";
+import sub2sing from "./sub2sing.json";
+import trojanflared from "./trojanflared.json";
+import wisp2socks from "./wisp2socks.json";
 
 export const targets = [
   "darwin-arm64",
@@ -19,7 +24,14 @@ export interface Package {
   sha256: Partial<Record<Target, string>>;
 }
 
-export const packages: Record<string, Package> = { pintle };
+export const packages: Record<string, Package> = {
+  pintle,
+  printproxy,
+  punch,
+  sub2sing,
+  trojanflared,
+  wisp2socks,
+};
 
 export function assetName(name: string, target: Target) {
   return `${name}-${target}${target.startsWith("windows-") ? ".exe" : ""}`;

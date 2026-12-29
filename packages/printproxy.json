@@ -1,0 +1,12 @@
+{
+  "repo": "PeronGH/printproxy",
+  "description": "Print the system proxy settings as shell export lines",
+  "license": "MIT",
+  "version": "6",
+  "sha256": {
+    "darwin-arm64": "d46cfa83b91817d3a5e7f265d7b9a5c6f213f3e8845397dd7e6d00fd7c0342d2",
+    "darwin-amd64": "a9620d91b70eb98692e48037c0d45a939e5d662450f2bedc07594b9ba837e89e",
+    "windows-arm64": "c9a6ae8e48681fd7095a7ab1b6a0bfe3b4e1451facb23eeaffcf5e1e3b009e57",
+    "windows-amd64": "22150315dbc7ddace3361d40d30436c9d4eb29e9619b415c4bf885c2a71fe29a"
+  }
+}

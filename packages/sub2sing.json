@@ -1,0 +1,13 @@
+{
+  "repo": "PeronGH/singer",
+  "description": "Convert proxy subscriptions to sing-box configuration",
+  "license": "GPL-3.0-only",
+  "version": "20",
+  "sha256": {
+    "darwin-arm64": "8567c9e1b6fdc7983f4f102a465117e6793b0d01c114554305ea9f1362ccb2e0",
+    "linux-arm64": "712a110577d16f237e414932a2bb7503233e5b712b9870fd3c2871c2c333f775",
+    "linux-amd64": "0c7279242f3990d8c1890494e7baef9e5df7bfdbaba8cb8284575b2c1e5ba184",
+    "windows-arm64": "1a7636262e5ff4fe0085af094ee891578bf881cf8dfcf8c1f2bd1b596fade643",
+    "windows-amd64": "cc55378179b34a52e41ee949abe5d85913acfbd7b068d1eaac844a4029d7110b"
+  }
+}

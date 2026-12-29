@@ -1,0 +1,14 @@
+{
+  "repo": "PeronGH/wisp2socks",
+  "description": "HTTP and SOCKS5 proxy over the Wisp protocol",
+  "license": "MIT",
+  "version": "0.1.1",
+  "sha256": {
+    "darwin-arm64": "64fbfb44e07f8a9630b36dd39bd2319792aa2a299325536ccd9cfcb462994ee2",
+    "darwin-amd64": "ea940b220813f446a9634eece5d3b1cb6c09474cd18d40b1ba041f641e2b7730",
+    "linux-arm64": "72340d4cc6aedbb32d678b9a888823d92e16adda096c5c7ddf0b824c695a5098",
+    "linux-amd64": "8573421ae5e5137a7a372e5ae9843fcba9717c4fcee95ad076e844e23d8a9b90",
+    "windows-arm64": "f238f03e8b4822a36a5240bee233515811e333d6378b0aa7581847aac23aef9d",
+    "windows-amd64": "eb6c1206cb9a230b638b8f4129deb253f9dd4828698824c07c3db1e2c7fd8032"
+  }
+}
