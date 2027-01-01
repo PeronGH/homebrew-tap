@@ -2,13 +2,13 @@
   "repo": "PeronGH/pintle",
   "description": "Lightweight unofficial CLI client for EagleCloud Yunshu",
   "license": "AGPL-3.0-only",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "sha256": {
-    "darwin-arm64": "79d433e04a00b0928ce40b8100737ec88b786ba460a5525e02f9f1d19c00b68b",
-    "darwin-amd64": "593296b615bdb20d8437a19176753a9ef02af705a5c58268365858b701c7de70",
-    "linux-arm64": "54f5129875d092ab1e026dddc1bc4921013aae8a74207fec9ac2fc17fd7a952e",
-    "linux-amd64": "206efb954b79b125d3fb461e0e071881f6f1bdf26287a1d0a280f5c0ac8bac90",
-    "windows-arm64": "2f7381d8675596b99ce42a1165fa79cf0bf91cafb13f6658255f726ff103048d",
-    "windows-amd64": "a741147115fbf3c46fd2fbec9c73f1b160bbfb78c4315033f1089fd75e8fb62d"
+    "darwin-arm64": "af2d74ca5ee919e2e8fc4381e41be9eb7c7a4e8a02b9f76dae5e8b7fa839c174",
+    "darwin-amd64": "9818b6f65fd3b1392d6fc6f9ef8010d1dc6e402d66e1d8f224ed0670af28f7a5",
+    "linux-arm64": "e55d29d0bf1c39f2bf37a9803698d2d63871b98b8aebbba908bba751cd17b96c",
+    "linux-amd64": "004c973556b600e47a813f2a137f7d342dd9d9e8f11f5a451932977800f42f85",
+    "windows-arm64": "381cc6df61988018320343ea489cfc9c6d3698d077dace2e584be681fb507dde",
+    "windows-amd64": "5d8e55cd5a90e771376de07c50782172f27a8a44b1c7c6e5bac352e4f6a052ae"
   }
 }
